@@ -43,7 +43,7 @@ Hinweise:
 ## Tablet
 
 - **Android-Tablet mit Chrome** ist nötig. iPads erlauben Webseiten keinen Zugriff auf USB-Adapter.
-- Die App muss über **https** geöffnet werden (z.B. über GitHub Pages). Dann in Chrome „Zum Startbildschirm hinzufügen“ wählen. Danach läuft sie auch ohne Internet an Bord.
+- Die App muss über **https** geöffnet werden (z.B. über GitHub Pages). Dann in Chrome „Zum Startbildschirm hinzufügen“ wählen. Danach läuft sie auch ohne Internet an Bord. Die App startet immer sofort aus dem Speicher des Tablets. Ist Internet da, lädt sie im Hintergrund eine neue Version, die ab dem nächsten Start gilt.
 - Erstes Verbinden: Adapter einstecken, in der App „USB-Adapter verbinden“ tippen, Adapter auswählen, Zugriff erlauben. Danach verbindet sich die App beim Einstecken von selbst.
 - In den Einstellungen zeigt „Letzte NMEA-Sätze“ die rohen Daten. Dort muss etwas wie `$IIMWV,045.0,R,12.5,N,A*xx` stehen.
 
